@@ -1,0 +1,117 @@
+/* ======================= VARIABLES DE MARCA ======================= */
+:root {
+    --green-brand: #5cb85c; /* Verde del logo */
+    --green-brand-dark: #4cae4c;
+    --brown-brand: #a0522d; /* Marrón/Dorado del logo */
+    --dark-brand: #343a40; /* Gris Oscuro */
+    --font-family: 'Poppins', sans-serif;
+}
+
+/* ======================= ESTILOS BASE ======================= */
+body {
+    font-family: var(--font-family);
+    color: var(--dark-brand);
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 700;
+}
+
+/* Clases de utilidad para usar en HTML */
+.text-green-brand {
+    color: var(--green-brand) !important;
+}
+
+.bg-dark-brand {
+    background-color: var(--dark-brand) !important;
+}
+
+.text-dark-brand {
+    color: var(--dark-brand) !important;
+}
+
+/* ======================= BOTONES ======================= */
+.btn-green-brand {
+    background-color: var(--green-brand);
+    border-color: var(--green-brand);
+    color: white;
+    transition: background-color 0.3s ease;
+}
+.btn-green-brand:hover {
+    background-color: var(--green-brand-dark);
+    border-color: var(--green-brand-dark);
+    color: white;
+}
+
+.btn-green-brand-dark {
+    background-color: var(--brown-brand); /* Usa el color tierra para contraste */
+    border-color: var(--brown-brand);
+    color: white;
+    transition: background-color 0.3s ease;
+}
+.btn-green-brand-dark:hover {
+    background-color: #8B4513; /* Un tono más oscuro de tierra */
+    border-color: #8B4513;
+    color: white;
+}
+
+/* Estilo para el botón del formulario de contacto */
+.btn-green-brand-light {
+    background-color: white;
+    border: 2px solid var(--green-brand);
+    color: var(--dark-brand);
+}
+.btn-green-brand-light:hover {
+    background-color: var(--green-brand);
+    color: white;
+}
+
+
+/* ======================= SECCIÓN HERO ======================= */
+.hero-section {
+    background-color: var(--dark-brand); /* Fondo oscuro para el hero */
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-section h1 {
+    font-size: 3rem;
+}
+@media (min-width: 992px) {
+    .hero-section h1 {
+        font-size: 4.5rem;
+    }
+}
+
+
+/* ======================= SECCIÓN PROCESO (LISTA) ======================= */
+.step-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    background-color: var(--green-brand);
+}
+
+
+/* ======================= SECCIÓN DE CONTACTO ======================= */
+.contact-section {
+    background-color: var(--brown-brand); /* Fondo color tierra para la sección de contacto */
+}
+.contact-section h2 {
+    color: white;
+}
+
+/* ======================= ICONOS DE BENEFICIOS ======================= */
+.icon-large {
+    font-size: 3rem;
+}
+
+/* ======================= AJUSTES MINIMALISTAS ======================= */
+.card {
+    border-radius: 12px;
+}
